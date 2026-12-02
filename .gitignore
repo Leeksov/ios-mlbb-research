@@ -1,0 +1,17 @@
+# Proprietary / copyrighted binaries — never commit
+*.ipa
+*.dylib
+*.ccf
+*.plugin
+*.bin
+UnityFramework*
+global-metadata*.dat
+dump.cs*
+# Live captures / PII (device fingerprints, request logs)
+*captures*/
+*.log
+decrypted_reports.txt
+# Build/OS cruft
+.DS_Store
+__pycache__/
+*.pyc
